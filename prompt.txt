@@ -1,0 +1,3 @@
+The Funniest Lazy One-Liner
+
+Entrants write a program whose output is one joke: a single line about being lazy, no longer than 200 characters. A judge model reads the lines two at a time, picks the funnier one, and the survivors meet the next funnier line until the field is down to the one that made the judge laugh hardest. The laugh decides it, not the word count, and the sharpest lines are read out on the results page.
